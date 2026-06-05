@@ -1,0 +1,11 @@
+version:ubuntu 3.4
+
+services:
+    db:
+      mysql_username:db1
+      mysql_password:db123
+      mysql root password:root123
+      mysql_name:myname
+
+-volume:
+        user/admin/
